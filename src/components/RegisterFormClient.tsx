@@ -160,9 +160,10 @@ export default function RegisterFormClient() {
           Candidate Bio &amp; Matchmaker Preference Form
         </h2>
         <p className="dash-panel-sub">
-          Apna mukammal bio aur kis tarah ka rishta chahye woh darj karein — boys
-          &amp; girls of all ages welcome (no age limit). Aap ki maloomat 100%
-          confidential rehti hai aur sirf manager (Mr. Rehan) dekh sakte hain.
+          Please share your complete candidate bio and matchmaker preferences
+          below — boys &amp; girls of all ages are welcome (no age limit). Your
+          information remains 100% confidential and is visible only to our
+          manager (Mr. Rehan).
         </p>
       </div>
 
@@ -175,7 +176,7 @@ export default function RegisterFormClient() {
       <form onSubmit={handleSubmit} className="reg-form" noValidate>
         <fieldset className="reg-fieldset">
           <legend className="reg-legend">
-            1. Candidate&apos;s Own Bio (Apna Bio Data)
+            1. Candidate&apos;s Own Bio
           </legend>
 
           <div className="reg-grid-3">
@@ -371,8 +372,7 @@ export default function RegisterFormClient() {
 
         <fieldset className="reg-fieldset">
           <legend className="reg-legend">
-            2. Desired Match &amp; Matchmaker Requirements (Kis Tarah Ka Rishta
-            Chahye)
+            2. Desired Match &amp; Matchmaker Requirements
           </legend>
 
           <div className="reg-grid-3">

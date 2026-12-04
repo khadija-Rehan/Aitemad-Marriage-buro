@@ -1709,6 +1709,11 @@ h2 em, h1 em { font-style: italic; color: var(--maroon); font-weight: 600; }
 
   .dash-topbar-inner { gap: 10px; }
   .dash-badge { display: none; }
+  .dash-main { padding: 24px 0 48px; }
+  .dash-header { margin-bottom: 18px; }
+  .dash-panel { padding: 18px 14px; }
+  .reg-fieldset { padding: 14px 12px 4px; }
+  .reg-legend { font-size: 0.96rem; line-height: 1.35; padding: 0 6px; }
   .dash-kpi-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
   .dash-kpi { padding: 16px; }
   .dash-kpi-val { font-size: 1.45rem; }
