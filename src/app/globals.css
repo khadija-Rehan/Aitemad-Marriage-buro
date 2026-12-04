@@ -80,6 +80,7 @@ input, textarea, select { font-family: inherit; }
 
 /* ---- 3. UTILITY ---- */
 .container {
+  width: 100%;
   max-width: var(--container);
   margin: 0 auto;
   padding: 0 28px;
@@ -122,6 +123,7 @@ h2 em, h1 em { font-style: italic; color: var(--maroon); font-weight: 600; }
 .btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
   padding: 13px 28px;
   border-radius: 50px;
@@ -130,6 +132,7 @@ h2 em, h1 em { font-style: italic; color: var(--maroon); font-weight: 600; }
   letter-spacing: 0.02em;
   transition: var(--transition);
   white-space: nowrap;
+  max-width: 100%;
 }
 .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 
@@ -981,13 +984,36 @@ h2 em, h1 em { font-style: italic; color: var(--maroon); font-weight: 600; }
   border-radius: var(--radius-lg);
   padding: 34px;
 }
+.contact-info,
+.contact-form-col,
+.about-text-col,
+.about-img-col,
+.hero-copy,
+.hero-visual,
+.dash-panel,
+.entry-box {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.ci-text,
+.fc-item > div,
+.fc-item a,
+.fc-item address {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
-.form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; min-width: 0; }
 .form-group label { font-size: 0.84rem; font-weight: 600; color: var(--text-dark); }
 .req { color: var(--maroon); }
 .form-group input,
 .form-group select,
 .form-group textarea {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   padding: 12px 15px;
   border: 1px solid rgba(30, 18, 23, 0.16);
   border-radius: var(--radius-sm);
@@ -1550,6 +1576,12 @@ h2 em, h1 em { font-style: italic; color: var(--maroon); font-weight: 600; }
 }
 
 @media (max-width: 768px) {
+  .btn {
+    white-space: normal;
+    text-align: center;
+    padding: 12px 20px;
+    line-height: 1.35;
+  }
   .nav-container { min-height: 62px; }
   .brand-mark-svg { width: 34px; height: 34px; }
   .brand-main { font-size: 1.1rem; }
@@ -1633,7 +1665,7 @@ h2 em, h1 em { font-style: italic; color: var(--maroon); font-weight: 600; }
 
 @media (max-width: 480px) {
   :root { --section-py: 48px; }
-  .container { padding: 0 18px; }
+  .container { padding: 0 16px; }
 
   .hero-editorial {
     padding: 86px 0 42px;
