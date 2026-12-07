@@ -27,7 +27,7 @@ export default function Loader() {
           <BrandMark size={64} variant="maroon" />
         </div>
         <p className="loader-brand">Aitemad</p>
-        <p className="loader-sub">Marriage Bureau</p>
+        <p className="loader-sub">Marriage Consultancy</p>
       </div>
     </div>
   );

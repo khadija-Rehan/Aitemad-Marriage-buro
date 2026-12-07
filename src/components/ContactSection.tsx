@@ -50,7 +50,7 @@ export default function ContactSection() {
     }
 
     const composed = [
-      `Assalam-o-Alaikum Mr. Rehan (Aitemad Marriage Bureau),`,
+      `Assalam-o-Alaikum Mr. Rehan (Aitemad Marriage Consultancy),`,
       `Name: ${cleanName}`,
       `Phone: ${cleanPhone}`,
       `Inquiry For: ${form.rishtaFor}`,
@@ -200,7 +200,7 @@ export default function ContactSection() {
               className="contact-form"
               onSubmit={handleWhatsAppSubmit}
               noValidate
-              aria-label="Send WhatsApp inquiry to Aitemad Marriage Bureau"
+              aria-label="Send WhatsApp inquiry to Aitemad Marriage Consultancy"
             >
               <h3 className="wa-form-title">Send Message on WhatsApp</h3>
               <p className="wa-form-sub">
@@ -316,7 +316,7 @@ export default function ContactSection() {
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Aitemad Marriage Bureau Railway Plaza office location map"
+            title="Aitemad Marriage Consultancy Railway Plaza office location map"
             aria-label="Google Map showing our office at Railway Plaza, Garhi Shahu, Lahore"
           />
         </div>

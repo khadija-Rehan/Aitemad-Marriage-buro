@@ -76,7 +76,7 @@ interface BrandLogoProps {
 
 export default function BrandLogo({
   theme = 'light',
-  subtitle = 'Marriage Bureau',
+  subtitle = 'Marriage Consultancy',
 }: BrandLogoProps) {
   const isDark = theme === 'dark';
 

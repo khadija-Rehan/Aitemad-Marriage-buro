@@ -254,7 +254,7 @@ export default function ManagerDashboardClient({
           </div>
           <h2 id="mgr-login-title">Manager Sign In</h2>
           <p className="dash-panel-sub">
-            Sirf Aitemad Marriage Bureau ke manager (Mr. Rehan) hi submitted
+            Sirf Aitemad Marriage Consultancy ke manager (Mr. Rehan) hi submitted
             applications aur bio data dekh sakte hain.
           </p>
 

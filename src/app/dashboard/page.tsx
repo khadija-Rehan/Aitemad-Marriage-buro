@@ -6,9 +6,9 @@ import ManagerDashboardClient from '@/components/ManagerDashboardClient';
 import { getAuthenticatedManager } from '@/lib/auth';
 
 export const metadata: Metadata = {
-  title: 'Manager Dashboard | Aitemad Marriage Bureau',
+  title: 'Manager Dashboard | Aitemad Marriage Consultancy',
   description:
-    'Private manager portal for Aitemad Marriage Bureau (Mr. Rehan) to review incoming rishta applications.',
+    'Private manager portal for Aitemad Marriage Consultancy (Mr. Rehan) to review incoming rishta applications.',
   robots: { index: false, follow: false },
 };
 
@@ -22,7 +22,7 @@ export default async function DashboardPage() {
           <Link
             href="/"
             className="logo"
-            aria-label="Back to Aitemad Marriage Bureau website"
+            aria-label="Back to Aitemad Marriage Consultancy website"
           >
             <BrandLogo theme="light" subtitle="Manager Portal" />
           </Link>

@@ -5,9 +5,9 @@ import BrandLogo from '@/components/BrandLogo';
 import RegisterFormClient from '@/components/RegisterFormClient';
 
 export const metadata: Metadata = {
-  title: 'Register Rishta Bio | Aitemad Marriage Bureau',
+  title: 'Register Rishta Bio | Aitemad Marriage Consultancy',
   description:
-    'Submit your candidate bio and desired matchmaker requirements privately to Aitemad Marriage Bureau (Mr. Rehan).',
+    'Submit your candidate bio and desired matchmaker requirements privately to Aitemad Marriage Consultancy (Mr. Rehan).',
 };
 
 export default function RegisterPage() {
@@ -18,9 +18,9 @@ export default function RegisterPage() {
           <Link
             href="/"
             className="logo"
-            aria-label="Back to Aitemad Marriage Bureau website"
+            aria-label="Back to Aitemad Marriage Consultancy website"
           >
-            <BrandLogo theme="light" subtitle="Marriage Bureau" />
+            <BrandLogo theme="light" subtitle="Marriage Consultancy" />
           </Link>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>

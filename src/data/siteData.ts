@@ -156,7 +156,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     couple: 'Zaid & Fatima',
     meta: 'Lahore • 2024',
     quote:
-      '"No hassle, no fake profiles — Aitemad Marriage Bureau handled everything with complete trust and dignity."',
+      '"No hassle, no fake profiles — Aitemad Marriage Consultancy handled everything with complete trust and dignity."',
   },
   {
     initials: 'HN',

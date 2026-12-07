@@ -110,7 +110,7 @@ export default function RegisterFormClient() {
 
   if (receipt) {
     const waFollowUp = `https://wa.me/923224055073?text=${encodeURIComponent(
-      `Assalam-o-Alaikum Mr. Rehan, maine Aitemad Marriage Bureau par rishta registration submit ki hai.\nReference Code: ${receipt.refCode}\nName: ${receipt.name}`
+      `Assalam-o-Alaikum Mr. Rehan, maine Aitemad Marriage Consultancy par rishta registration submit ki hai.\nReference Code: ${receipt.refCode}\nName: ${receipt.name}`
     )}`;
 
     return (
@@ -123,7 +123,7 @@ export default function RegisterFormClient() {
           Reference Code: <strong>{receipt.refCode}</strong>
         </p>
         <p className="dash-panel-sub" style={{ maxWidth: 520, margin: '0 auto 24px' }}>
-          {receipt.message} Aap ka data sirf Aitemad Marriage Bureau ke manager
+          {receipt.message} Aap ka data sirf Aitemad Marriage Consultancy ke manager
           (Mr. Rehan) ke paas mehfooz hai aur kisi aur ko nazar nahi aata.
         </p>
 
@@ -511,7 +511,7 @@ export default function RegisterFormClient() {
           aria-hidden="true"
         />
         <strong>100% Confidential:</strong> Your application is visible only to
-        the Aitemad Marriage Bureau manager (Mr. Rehan) in the private dashboard
+        the Aitemad Marriage Consultancy manager (Mr. Rehan) in the private dashboard
         — no other visitor can view your details.
       </div>
     </section>

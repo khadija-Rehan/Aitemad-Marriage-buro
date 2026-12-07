@@ -36,12 +36,12 @@ export default function Footer() {
                 href="#home"
                 onClick={(e) => handleAnchor(e, '#home')}
                 className="footer-logo"
-                aria-label="Aitemad Marriage Bureau"
+                aria-label="Aitemad Marriage Consultancy"
               >
                 <BrandLogo theme="dark" />
               </a>
               <p className="footer-desc">
-                Aitemad Marriage Bureau (Proprietor: Mr. Rehan) — Helping
+                Aitemad Marriage Consultancy (Proprietor: Mr. Rehan) — Helping
                 families find trusted, compatible rishtas for boys and girls of
                 all ages.
               </p>
@@ -51,7 +51,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="footer-wa-link"
-                  aria-label="WhatsApp Aitemad Marriage Bureau on 0322 4055073"
+                  aria-label="WhatsApp Aitemad Marriage Consultancy on 0322 4055073"
                 >
                   <MessageCircle size={15} aria-hidden="true" />
                   <span>WhatsApp: 0322 4055073</span>
@@ -213,7 +213,7 @@ export default function Footer() {
       <div className="footer-bottom">
         <div className="container footer-bottom-inner">
           <p>
-            &copy; <span id="footerYear">{year}</span> Aitemad Marriage Bureau.
+            &copy; <span id="footerYear">{year}</span> Aitemad Marriage Consultancy.
             All rights reserved.
           </p>
           <p>

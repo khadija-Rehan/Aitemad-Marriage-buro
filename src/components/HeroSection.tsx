@@ -119,7 +119,7 @@ export default function HeroSection() {
       <div className="container hero-split">
         <div className="hero-copy">
           <p className="hero-eyebrow">
-            Aitemad Marriage Bureau &bull; Proprietor: Mr. Rehan
+            Aitemad Marriage Consultancy &bull; Proprietor: Mr. Rehan
           </p>
 
           <h1 className="hero-title">

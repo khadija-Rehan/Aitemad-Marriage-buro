@@ -44,7 +44,7 @@ export default function AboutSection() {
 
             <p className="about-lead">
               Led by proprietor <strong>Mr. Rehan</strong>,{' '}
-              <strong>Aitemad Marriage Bureau</strong> helps families find
+              <strong>Aitemad Marriage Consultancy</strong> helps families find
               compatible, verified rishtas for both boys and girls of all ages
               — never married, divorced, or widowed — with complete honesty and
               confidentiality.

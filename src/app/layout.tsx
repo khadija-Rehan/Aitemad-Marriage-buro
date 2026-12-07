@@ -25,19 +25,19 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'Aitemad Marriage Bureau | Trusted Rishta & Matchmaking in Lahore',
+  title: 'Aitemad Marriage Consultancy | Trusted Rishta & Matchmaking in Lahore',
   description:
-    'Aitemad Marriage Bureau (Proprietor: Mr. Rehan) — Trusted Pakistani rishta and matchmaking service in Lahore for boys and girls of all ages.',
+    'Aitemad Marriage Consultancy (Proprietor: Mr. Rehan) — Trusted Pakistani rishta and matchmaking service in Lahore for boys and girls of all ages.',
   keywords: [
-    'Aitemad Marriage Bureau',
+    'Aitemad Marriage Consultancy',
     'rishta Lahore',
-    'marriage bureau Garhi Shahu',
+    'marriage consultancy Garhi Shahu',
     'Pakistani matchmaking',
-    'matrimonial bureau Lahore',
+    'matrimonial consultancy Lahore',
     'verified rishtay',
     'Mr Rehan',
   ],
-  authors: [{ name: 'Aitemad Marriage Bureau' }],
+  authors: [{ name: 'Aitemad Marriage Consultancy' }],
   robots: { index: true, follow: true },
 };
 
