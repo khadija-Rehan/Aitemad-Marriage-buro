@@ -82,6 +82,15 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
+                    href="#profiles"
+                    onClick={(e) => handleAnchor(e, '#profiles')}
+                  >
+                    <ChevronRight size={13} aria-hidden="true" /> Rishta
+                    Profiles
+                  </a>
+                </li>
+                <li>
+                  <a
                     href="#success-stories"
                     onClick={(e) => handleAnchor(e, '#success-stories')}
                   >

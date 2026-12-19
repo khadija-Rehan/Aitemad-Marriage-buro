@@ -5,6 +5,7 @@ import GallerySection from '@/components/GallerySection';
 import HeroSection from '@/components/HeroSection';
 import Loader from '@/components/Loader';
 import Navbar from '@/components/Navbar';
+import ProfilesSection from '@/components/ProfilesSection';
 import ScrollRevealProvider from '@/components/ScrollRevealProvider';
 import ScrollToTop from '@/components/ScrollToTop';
 import ServicesSection from '@/components/ServicesSection';
@@ -23,6 +24,7 @@ export default function HomePage() {
         <HeroSection />
         <AboutSection />
         <ServicesSection />
+        <ProfilesSection />
         <WhyChooseUsSection />
         <SuccessStoriesSection />
         <GallerySection />
