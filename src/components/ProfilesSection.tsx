@@ -27,6 +27,12 @@ const CATEGORY_ICONS: Record<ProfileCategoryId, React.ReactNode> = {
   graduates: <GraduationCap size={18} aria-hidden="true" />,
 };
 
+function getCasteBadge(profile: RishtaProfile): string {
+  if (profile.caste) return profile.caste;
+  const parts = profile.sectCaste.split('•').map((s) => s.trim());
+  return parts.length > 1 ? parts[parts.length - 1] : profile.sectCaste;
+}
+
 function buildWhatsAppLink(profile: RishtaProfile): string {
   const msg = `Assalam-o-Alaikum Mr. Rehan (Aitemad Marriage Consultancy), mujhe Profile ${profile.code} (${profile.gender} - ${profile.categoryLabel}, Age ${profile.age}) ke baare mein maloomat aur family contact chahye.`;
   return `https://wa.me/923224055073?text=${encodeURIComponent(msg)}`;
@@ -157,6 +163,9 @@ export default function ProfilesSection() {
                             className={`profile-gender-badge ${profile.gender.toLowerCase()}`}
                           >
                             {profile.gender}
+                          </span>
+                          <span className="profile-caste-badge">
+                            Caste: {getCasteBadge(profile)}
                           </span>
                         </div>
                         <span className="profile-cat-tag">
